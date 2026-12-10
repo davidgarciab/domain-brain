@@ -4,6 +4,11 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-10
+
+- Maintenance: updated dependencies, including Better Auth, React Router and Nodemailer. No
+  configuration or upgrade steps needed
+
 ## [0.2.1] - 2026-11-16
 
 - Fix: sign-up, sign-in and every form failed with "Bad Request" when the app runs behind an
